@@ -1,0 +1,13 @@
+# Build-Ausgaben
+buch.pdf
+buch.epub
+buch.html
+*.aux
+*.log
+*.toc
+*.out
+
+# Editor / OS
+.DS_Store
+.vscode/
+*.bak
